@@ -1,0 +1,6 @@
+{
+  "name": "Instagram Post Preview",
+  "description": "An interactive tool to preview, customize, and plan Instagram posts in clean Light and Dark modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
